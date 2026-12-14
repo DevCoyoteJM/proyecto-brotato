@@ -23,6 +23,7 @@ shape = SubResource("RectangleShape2D_iuuy6")
 position_smoothing_enabled = true
 
 [node name="Arma" type="Node2D" parent="." unique_id=249378864]
+position = Vector2(5, 1)
 script = ExtResource("3_njcx7")
 escena_bala = ExtResource("4_xutah")
 

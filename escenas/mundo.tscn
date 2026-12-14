@@ -1,22 +1,17 @@
 [gd_scene format=3 uid="uid://b3osmeuo3wwgj"]
 
+[ext_resource type="Script" uid="uid://3qagphcn36at" path="res://scripts/mundo.gd" id="1_6wjgb"]
 [ext_resource type="PackedScene" uid="uid://dya7ubftur265" path="res://escenas/jugador.tscn" id="1_cdbbl"]
-[ext_resource type="Texture2D" uid="uid://b54lgc754mhnx" path="res://icon.svg" id="2_6wjgb"]
 [ext_resource type="PackedScene" uid="uid://beyjv0kdl41h1" path="res://escenas/enemigo.tscn" id="3_glrvs"]
 
 [node name="Mundo" type="Node2D" unique_id=1530837395]
-position = Vector2(-84, -5)
+position = Vector2(-123, -9)
+script = ExtResource("1_6wjgb")
+escena_enemigo = ExtResource("3_glrvs")
 
 [node name="Jugador" parent="." unique_id=993221895 instance=ExtResource("1_cdbbl")]
-position = Vector2(154, 119)
+position = Vector2(278, 176)
 
-[node name="Icon" type="Sprite2D" parent="." unique_id=2069588428]
-position = Vector2(506, -29)
-texture = ExtResource("2_6wjgb")
-
-[node name="Icon2" type="Sprite2D" parent="." unique_id=548058168]
-position = Vector2(522, 205)
-texture = ExtResource("2_6wjgb")
-
-[node name="Enemigo" parent="." unique_id=1408351805 instance=ExtResource("3_glrvs")]
-position = Vector2(601, 417)
+[node name="TimerEnemigos" type="Timer" parent="." unique_id=1968904200]
+wait_time = 1.5
+autostart = true
