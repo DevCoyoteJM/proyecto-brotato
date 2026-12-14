@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://beyjv0kdl41h1" path="res://escenas/enemigo.tscn" id="3_glrvs"]
 
 [node name="Mundo" type="Node2D" unique_id=1530837395]
-position = Vector2(-4, -139)
+position = Vector2(-84, -5)
 
 [node name="Jugador" parent="." unique_id=993221895 instance=ExtResource("1_cdbbl")]
 position = Vector2(154, 119)

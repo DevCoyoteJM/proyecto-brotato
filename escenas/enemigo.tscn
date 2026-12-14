@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jpodt"]
 size = Vector2(128, 128)
 
-[node name="Enemigo" type="CharacterBody2D" unique_id=1408351805]
+[node name="Enemigo" type="CharacterBody2D" unique_id=1408351805 groups=["enemigos"]]
 script = ExtResource("1_uhebs")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=858132390]

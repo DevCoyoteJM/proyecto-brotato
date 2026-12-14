@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://bcwlt6gmhmen5" path="res://scripts/jugador.gd" id="1_jpodt"]
 [ext_resource type="Texture2D" uid="uid://b54lgc754mhnx" path="res://icon.svg" id="1_tml57"]
+[ext_resource type="Script" uid="uid://cb3jlmo053o8i" path="res://scripts/arma.gd" id="3_njcx7"]
+[ext_resource type="PackedScene" uid="uid://popnfsm4t53q" path="res://escenas/bala.tscn" id="4_xutah"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iuuy6"]
 size = Vector2(131, 129)
@@ -19,3 +21,11 @@ shape = SubResource("RectangleShape2D_iuuy6")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=386741152]
 position_smoothing_enabled = true
+
+[node name="Arma" type="Node2D" parent="." unique_id=249378864]
+script = ExtResource("3_njcx7")
+escena_bala = ExtResource("4_xutah")
+
+[node name="Timer" type="Timer" parent="Arma" unique_id=1325644564]
+wait_time = 0.6
+autostart = true
